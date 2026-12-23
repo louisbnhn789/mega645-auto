@@ -1,11 +1,15 @@
 {
-  "last_draw": "2026-12-20",
-  "target_date": "2026-12-23",
-  "stale_days": 3,
-  "draws": 1604,
-  "weekday_draws": 535,
+  "last_draw": "2026-12-23",
+  "target_date": "2026-12-25",
+  "stale_days": 1,
+  "draws": 1605,
+  "weekday_draws": 533,
   "source": "https://raw.githubusercontent.com/NhanAZ-Data/vietlott-data-research/main/datasets/draws/mega645/all.csv + https://raw.githubusercontent.com/vietvudanh/vietlott-data/main/data/power645.jsonl",
   "last_five_draws": [
+    {
+      "date": "2026-12-23",
+      "numbers": "01-22-23-36-39-41"
+    },
     {
       "date": "2026-12-20",
       "numbers": "08-13-16-33-36-43"
@@ -21,10 +25,6 @@
     {
       "date": "2026-12-13",
       "numbers": "15-29-33-37-42-43"
-    },
-    {
-      "date": "2026-12-11",
-      "numbers": "03-08-09-13-15-38"
     }
   ],
   "method_sets": [
@@ -34,286 +34,286 @@
       "description": "Ưu tiên số và cặp số xuất hiện nhiều trong toàn bộ lịch sử.",
       "numbers": "07-10-20-22-37-44",
       "metrics": {
-        "history": 91.7,
-        "trend": 43.3,
-        "gap": 9.8
+        "history": 92.0,
+        "trend": 52.4,
+        "gap": 9.4
       }
     },
     {
       "code": "B",
       "name": "Xu hướng gần",
       "description": "So sánh tần suất 30 và 60 kỳ với nền 150 kỳ gần nhất.",
-      "numbers": "01-14-15-33-38-40",
+      "numbers": "01-14-22-33-38-40",
       "metrics": {
-        "history": 32.6,
-        "trend": 72.7,
-        "gap": 18.9
+        "history": 42.4,
+        "trend": 77.8,
+        "gap": 10.9
       }
     },
     {
       "code": "C",
       "name": "Kết hợp",
       "description": "Kết hợp tần suất lịch sử, xu hướng gần và khoảng cách xuất hiện.",
-      "numbers": "10-11-19-22-40-44",
+      "numbers": "10-11-20-22-40-44",
       "metrics": {
         "history": 75.4,
-        "trend": 53.3,
-        "gap": 35.6
+        "trend": 63.3,
+        "gap": 23.9
       }
     }
   ],
   "top_pairs": [
     {
-      "pair": "29-37",
-      "all": 37,
-      "weekday": 20,
+      "pair": "02-15",
+      "all": 33,
+      "weekday": 16,
       "recent": 5,
-      "historical_score_pct": 3.235
+      "historical_score_pct": 2.801
     },
     {
-      "pair": "07-20",
-      "all": 34,
-      "weekday": 19,
-      "recent": 4,
-      "historical_score_pct": 2.975
-    },
-    {
-      "pair": "37-45",
+      "pair": "10-38",
       "all": 29,
       "weekday": 16,
-      "recent": 6,
-      "historical_score_pct": 2.944
-    },
-    {
-      "pair": "01-23",
-      "all": 32,
-      "weekday": 13,
-      "recent": 8,
-      "historical_score_pct": 2.914
-    },
-    {
-      "pair": "06-44",
-      "all": 39,
-      "weekday": 14,
-      "recent": 6,
-      "historical_score_pct": 2.724
-    },
-    {
-      "pair": "20-33",
-      "all": 29,
-      "weekday": 14,
-      "recent": 6,
-      "historical_score_pct": 2.724
-    },
-    {
-      "pair": "09-30",
-      "all": 33,
-      "weekday": 15,
       "recent": 5,
-      "historical_score_pct": 2.684
-    },
-    {
-      "pair": "16-28",
-      "all": 26,
-      "weekday": 15,
-      "recent": 5,
-      "historical_score_pct": 2.684
-    },
-    {
-      "pair": "29-40",
-      "all": 28,
-      "weekday": 15,
-      "recent": 5,
-      "historical_score_pct": 2.684
-    },
-    {
-      "pair": "10-22",
-      "all": 38,
-      "weekday": 19,
-      "recent": 2,
-      "historical_score_pct": 2.675
+      "historical_score_pct": 2.801
     },
     {
       "pair": "04-25",
       "all": 38,
+      "weekday": 13,
+      "recent": 7,
+      "historical_score_pct": 2.769
+    },
+    {
+      "pair": "20-22",
+      "all": 34,
+      "weekday": 14,
+      "recent": 6,
+      "historical_score_pct": 2.729
+    },
+    {
+      "pair": "41-45",
+      "all": 24,
+      "weekday": 15,
+      "recent": 5,
+      "historical_score_pct": 2.69
+    },
+    {
+      "pair": "36-43",
+      "all": 32,
       "weekday": 12,
       "recent": 7,
-      "historical_score_pct": 2.653
+      "historical_score_pct": 2.658
     },
     {
       "pair": "22-44",
       "all": 34,
       "weekday": 13,
       "recent": 6,
-      "historical_score_pct": 2.614
+      "historical_score_pct": 2.619
     },
     {
-      "pair": "16-24",
-      "all": 31,
+      "pair": "06-39",
+      "all": 36,
+      "weekday": 17,
+      "recent": 3,
+      "historical_score_pct": 2.611
+    },
+    {
+      "pair": "19-30",
+      "all": 37,
+      "weekday": 17,
+      "recent": 3,
+      "historical_score_pct": 2.611
+    },
+    {
+      "pair": "19-36",
+      "all": 30,
       "weekday": 14,
       "recent": 5,
-      "historical_score_pct": 2.574
+      "historical_score_pct": 2.579
     },
     {
-      "pair": "20-44",
-      "all": 28,
-      "weekday": 14,
-      "recent": 5,
-      "historical_score_pct": 2.574
-    },
-    {
-      "pair": "33-34",
-      "all": 29,
+      "pair": "04-17",
+      "all": 25,
       "weekday": 15,
       "recent": 4,
-      "historical_score_pct": 2.534
+      "historical_score_pct": 2.54
+    },
+    {
+      "pair": "16-41",
+      "all": 31,
+      "weekday": 15,
+      "recent": 4,
+      "historical_score_pct": 2.54
     },
     {
       "pair": "06-20",
       "all": 29,
       "weekday": 12,
       "recent": 6,
-      "historical_score_pct": 2.503
+      "historical_score_pct": 2.508
     },
     {
-      "pair": "23-38",
+      "pair": "31-36",
       "all": 28,
       "weekday": 12,
       "recent": 6,
-      "historical_score_pct": 2.503
+      "historical_score_pct": 2.508
     },
     {
-      "pair": "10-11",
-      "all": 34,
-      "weekday": 13,
-      "recent": 5,
-      "historical_score_pct": 2.464
+      "pair": "36-41",
+      "all": 31,
+      "weekday": 12,
+      "recent": 6,
+      "historical_score_pct": 2.508
     },
     {
-      "pair": "13-20",
-      "all": 37,
-      "weekday": 17,
-      "recent": 2,
-      "historical_score_pct": 2.455
-    },
-    {
-      "pair": "18-29",
-      "all": 36,
-      "weekday": 17,
-      "recent": 2,
-      "historical_score_pct": 2.455
-    },
-    {
-      "pair": "02-06",
-      "all": 24,
+      "pair": "01-10",
+      "all": 29,
       "weekday": 14,
       "recent": 4,
-      "historical_score_pct": 2.424
+      "historical_score_pct": 2.429
     },
     {
-      "pair": "02-10",
+      "pair": "22-33",
+      "all": 27,
+      "weekday": 14,
+      "recent": 4,
+      "historical_score_pct": 2.429
+    },
+    {
+      "pair": "25-41",
+      "all": 25,
+      "weekday": 14,
+      "recent": 4,
+      "historical_score_pct": 2.429
+    },
+    {
+      "pair": "27-41",
       "all": 30,
       "weekday": 14,
       "recent": 4,
-      "historical_score_pct": 2.424
+      "historical_score_pct": 2.429
     },
     {
-      "pair": "08-15",
-      "all": 28,
-      "weekday": 14,
-      "recent": 4,
-      "historical_score_pct": 2.424
-    },
-    {
-      "pair": "03-11",
-      "all": 26,
+      "pair": "06-44",
+      "all": 39,
       "weekday": 11,
       "recent": 6,
-      "historical_score_pct": 2.393
+      "historical_score_pct": 2.398
     },
     {
-      "pair": "06-16",
-      "all": 28,
+      "pair": "09-36",
+      "all": 24,
       "weekday": 11,
       "recent": 6,
-      "historical_score_pct": 2.393
+      "historical_score_pct": 2.398
+    },
+    {
+      "pair": "12-41",
+      "all": 25,
+      "weekday": 11,
+      "recent": 6,
+      "historical_score_pct": 2.398
     },
     {
       "pair": "14-20",
       "all": 27,
       "weekday": 11,
       "recent": 6,
-      "historical_score_pct": 2.393
+      "historical_score_pct": 2.398
     },
     {
-      "pair": "20-22",
-      "all": 34,
-      "weekday": 11,
-      "recent": 6,
-      "historical_score_pct": 2.393
-    },
-    {
-      "pair": "02-24",
-      "all": 34,
+      "pair": "10-37",
+      "all": 32,
       "weekday": 15,
       "recent": 3,
-      "historical_score_pct": 2.384
+      "historical_score_pct": 2.39
     },
     {
-      "pair": "02-17",
-      "all": 24,
+      "pair": "07-45",
+      "all": 31,
       "weekday": 12,
       "recent": 5,
-      "historical_score_pct": 2.353
+      "historical_score_pct": 2.358
     },
     {
       "pair": "15-33",
       "all": 29,
       "weekday": 9,
       "recent": 7,
-      "historical_score_pct": 2.323
+      "historical_score_pct": 2.326
+    },
+    {
+      "pair": "04-41",
+      "all": 32,
+      "weekday": 13,
+      "recent": 4,
+      "historical_score_pct": 2.319
+    },
+    {
+      "pair": "26-42",
+      "all": 32,
+      "weekday": 13,
+      "recent": 4,
+      "historical_score_pct": 2.319
+    },
+    {
+      "pair": "07-38",
+      "all": 21,
+      "weekday": 10,
+      "recent": 6,
+      "historical_score_pct": 2.287
+    },
+    {
+      "pair": "22-23",
+      "all": 27,
+      "weekday": 10,
+      "recent": 6,
+      "historical_score_pct": 2.287
     }
   ],
   "top_sets": [
     {
-      "numbers": "06-20-29-37-40-44",
-      "score": 0.34225
+      "numbers": "16-20-22-36-41-45",
+      "score": 0.32467
     },
     {
-      "numbers": "07-20-29-37-40-44",
-      "score": 0.34207
+      "numbers": "02-31-36-38-41-45",
+      "score": 0.32025
     },
     {
-      "numbers": "07-20-29-37-40-45",
-      "score": 0.33775
+      "numbers": "04-13-16-22-23-41",
+      "score": 0.31875
     },
     {
-      "numbers": "20-24-29-37-40-44",
-      "score": 0.33656
+      "numbers": "02-12-31-36-41-45",
+      "score": 0.31851
     },
     {
-      "numbers": "20-29-33-37-40-44",
-      "score": 0.33524
+      "numbers": "20-22-31-33-36-43",
+      "score": 0.31819
     },
     {
-      "numbers": "06-20-22-29-37-44",
-      "score": 0.33273
+      "numbers": "16-20-22-33-36-41",
+      "score": 0.31811
     },
     {
-      "numbers": "20-29-30-37-40-44",
-      "score": 0.33034
+      "numbers": "07-10-16-38-41-45",
+      "score": 0.31535
     },
     {
-      "numbers": "20-29-35-37-40-44",
-      "score": 0.32924
+      "numbers": "10-13-16-36-38-41",
+      "score": 0.31528
     },
     {
-      "numbers": "06-20-29-35-37-44",
-      "score": 0.32713
+      "numbers": "02-10-31-36-38-43",
+      "score": 0.31504
     },
     {
-      "numbers": "20-23-29-37-40-44",
-      "score": 0.32263
+      "numbers": "16-30-36-38-41-45",
+      "score": 0.31496
     }
   ]
 }
