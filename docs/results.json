@@ -1,7 +1,7 @@
 {
   "last_draw": "2027-01-01",
   "target_date": "2027-01-03",
-  "stale_days": 1,
+  "stale_days": 2,
   "draws": 1609,
   "weekday_draws": 537,
   "source": "https://raw.githubusercontent.com/NhanAZ-Data/vietlott-data-research/main/datasets/draws/mega645/all.csv + https://raw.githubusercontent.com/vietvudanh/vietlott-data/main/data/power645.jsonl",
